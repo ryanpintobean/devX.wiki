@@ -27,12 +27,9 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 | Attribute | Value |
 |-----------|-------|
 | **Component Name** | Promo Card |
-| **Component Group** | Marketing/Commerce |
 | **Primary Purpose** | Promote products and services |
 | **Target Audience** | Website visitors, potential customers, existing customers |
 | **AEM Version(s)** | Cloud Service |
-| **Delivery Format** | Responsive, grid-compatible |
-| **Integration Scope** | Product catalog, pricing engine, commerce platforms |
 
 ---
 
