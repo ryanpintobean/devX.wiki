@@ -117,46 +117,7 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ---
 
-## 6. Configurable Properties
-
-### Component Dialog Configuration
-
-| Property | Type | Default | Description | Required |
-|----------|------|---------|-------------|----------|
-| **Product/Service Title** | Text | - | Card title/heading | Yes |
-| **Description** | RTE | - | Short product/service description | Yes |
-| **Image** | Image | - | Product/service primary image | Yes |
-| **Image Alt Text** | Text | - | Accessibility alt text for image | Yes |
-| **Regular Price** | Number | - | Original/regular price | Yes |
-| **Sale Price** | Number | - | Discounted/promotional price | No |
-| **Price Currency** | Select | USD | Currency symbol (USD, EUR, GBP, etc.) | No |
-| **Discount Label** | Text | - | Discount percentage or savings text (e.g., "30% OFF") | No |
-| **Availability Status** | Select | In Stock | In Stock, Limited Stock, Out of Stock, Pre-order | No |
-| **Promotional Badge** | Select | None | None, Sale, New, Limited Time, Popular, Featured | No |
-| **Primary CTA Text** | Text | "Add to Cart" | Primary button label | No |
-| **Primary CTA Link** | Path | - | Primary button link destination | Yes |
-| **Primary CTA Target** | Select | Same Window | Same Window or New Window | No |
-| **Secondary CTA Text** | Text | - | Secondary button label (optional) | No |
-| **Secondary CTA Link** | Path | - | Secondary button link destination | No |
-| **Card Layout** | Select | Vertical | Vertical, Horizontal, Minimal | No |
-| **Display Rating** | Checkbox | Unchecked | Show product rating (if available) | No |
-| **Rating Value** | Number | 0 | Star rating 0-5 | No |
-| **Review Count** | Number | 0 | Number of reviews | No |
-| **Category/Tag** | Text | - | Product category or tag | No |
-| **Start Date** | DateTime | - | Scheduled promotion start date/time | No |
-| **End Date** | DateTime | - | Scheduled promotion end date/time | No |
-| **Audience Targeting** | Select | All Users | All Users, New Customers, Returning Customers | No |
-| **Device Targeting** | CheckboxGroup | All | Mobile, Tablet, Desktop (select multiple) | No |
-| **Background Color** | Color | Theme | Custom card background color | No |
-| **Text Color** | Color | Theme | Custom text color | No |
-| **CTA Button Color** | Color | Theme | Custom CTA button color | No |
-| **Badge Color** | Color | Auto | Custom badge background color | No |
-| **Custom CSS Classes** | Text | - | Additional CSS class names | No |
-| **Analytics Tracking ID** | Text | - | Custom tracking identifier | No |
-
----
-
-## 7. Use Cases
+## 6. Use Cases
 
 ### UC1: Product Launch Promotion
 **Actor:** Marketing Manager  
@@ -220,24 +181,7 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ---
 
-## 8. Success Criteria
-
-| Criteria | Target | Measurement |
-|----------|--------|-------------|
-| Component renders correctly on all supported devices | 100% | Manual QA testing |
-| Card click-through rate | > 5% baseline | Analytics dashboard |
-| Conversion rate improvement vs. static images | > 15% | E-commerce analytics |
-| Page load time impact | < 150ms additional | Performance testing |
-| Accessibility compliance | WCAG 2.1 AA | Automated testing + manual audit |
-| Content manager can create card in < 3 minutes | 90% of cases | User testing |
-| Image load optimization | < 100kb average | Performance audit |
-| Mobile conversion rate | > 3% | Analytics monitoring |
-| Component availability/uptime | 99.9% | Monitoring |
-| User engagement (average time on card) | > 2 seconds | Heatmap analytics |
-
----
-
-## 9. Design Requirements
+## 7. Design Requirements
 
 ### Mobile
 
@@ -247,7 +191,7 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ---
 
-## 10. Timeline & Milestones
+## 8. Timeline & Milestones
 
 | Phase | Duration | Start Date | End Date | Deliverables |
 |-------|----------|-----------|---------|--------------|
@@ -262,7 +206,7 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ---
 
-## 11. Acceptance Criteria
+## 9. Acceptance Criteria
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
@@ -279,56 +223,7 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ---
 
-## 12. Assumptions & Constraints
-
-### Assumptions
-- AEM Cloud Service
-- Product catalog and pricing data is available via API or backend system
-- Commerce platform integration requirements are finalized
-- Brand guidelines and design system are established
-- Analytics infrastructure (DTM/Launch) is configured
-- Image assets will be provided in supported formats
-
-### Constraints
-- Component must work within AEM's responsive grid system
-- Must comply with existing security and privacy policies
-- Limited to publicly available product information (no internal pricing)
-- Cannot override core commerce platform functionality
-- Must support existing content migration if applicable
-- Limited customization beyond provided dialog properties
-
----
-
-## 13. Risk & Mitigation
-
-| Risk | Impact | Probability | Mitigation |
-|------|--------|-------------|-----------|
-| Commerce platform integration delays | HIGH | MEDIUM | Early API documentation review, parallel development |
-| Performance issues with large product catalogs | HIGH | MEDIUM | Implement pagination, lazy loading, caching strategy |
-| Image optimization complexity | MEDIUM | MEDIUM | Use AEM DAM features, CDN, automated image service |
-| Pricing data sync issues | MEDIUM | MEDIUM | Implement error handling, fallback display, monitoring |
-| Accessibility compliance gaps | HIGH | LOW | Early WCAG testing, regular audits, expert review |
-| Content manager training gaps | MEDIUM | MEDIUM | Comprehensive documentation, video tutorials, support |
-| Browser compatibility issues | MEDIUM | LOW | Extensive cross-browser testing, polyfills |
-| Conversion tracking accuracy | MEDIUM | MEDIUM | Implement validation, QA testing, analytics review |
-
----
-
-## 14. Success Metrics (Post-Launch)
-
-| Metric | Baseline | 30-Day Target | 90-Day Target |
-|--------|----------|---------------|---------------|
-| Average card CTR | - | > 5% | > 7% |
-| Conversion Rate | - | > 2.5% | > 3.5% |
-| Average Time on Card | - | > 2s | > 2.5s |
-| Page Load Time Impact | < 150ms | < 150ms | < 150ms |
-| Mobile vs Desktop Performance | - | Parity | Parity |
-| Content Creation Volume | - | > 50 cards/month | > 100 cards/month |
-| User Satisfaction Score | - | > 4.0/5.0 | > 4.5/5.0 |
-
----
-
-## 15. Approval Sign-off
+## 10. Approval Sign-off
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
@@ -340,7 +235,7 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ---
 
-## 16. Document History
+## 11. Document History
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
