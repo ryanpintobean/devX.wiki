@@ -30,7 +30,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 | **Component Group** | Communication/Messaging |
 | **Primary Purpose** | Alert customers of important information |
 | **Target Audience** | Website visitors, subscribers, registered users |
-| **AEM Version(s)** | AEM 6.5+, Cloud Service |
+| **AEM Version(s)** | Cloud Service |
 | **Delivery Format** | Responsive, mobile-friendly |
 
 ---
@@ -177,26 +177,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 9. Dependencies
-
-### AEM Requirements
-- **Minimum Version:** AEM 6.5.0
-- **Recommended Version:** AEM Cloud Service (latest)
-- **Core Components:** AEM Core Components v2.0+
-
-### External Libraries
-- Moment.js (v2.29+) - Date/time handling
-- jQuery (if not already in AEM) - Event handling
-- Font Awesome (optional) - Icon library
-
-### Integration Points
-- WCM Core Components
-- Analytics/DTM (for tracking)
-- Multi-site manager (for content distribution)
-
----
-
-## 10. Timeline & Milestones
+## 9. Timeline & Milestones
 
 | Phase | Duration | Start Date | End Date | Deliverables |
 |-------|----------|-----------|---------|--------------|
@@ -210,7 +191,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 11. Acceptance Criteria
+## 10. Acceptance Criteria
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
@@ -223,10 +204,10 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 12. Assumptions & Constraints
+## 11. Assumptions & Constraints
 
 ### Assumptions
-- AEM Cloud Service or AEM 6.5+ will be available
+- AEM Cloud Service
 - Required libraries are already available in the AEM instance
 - Design system/brand guidelines are finalized
 - Analytics infrastructure (DTM/Launch) is configured
@@ -239,7 +220,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 13. Risk & Mitigation
+## 12. Risk & Mitigation
 
 | Risk | Impact | Probability | Mitigation |
 |------|--------|-------------|-----------|
@@ -250,7 +231,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 14. Approval Sign-off
+## 13. Approval Sign-off
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
@@ -261,7 +242,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 15. Document History
+## 14. Document History
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
