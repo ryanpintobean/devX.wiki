@@ -1,5 +1,5 @@
 # Business Requirements Document (BRD)
-## AEM CMS Component: Notification
+## AEM Component: Notification
 
 **Document Version:** 1.0  
 **Created Date:** February 9, 2026  
