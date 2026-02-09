@@ -176,7 +176,13 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 9. Timeline & Milestones
+## 8. Design Requirements
+
+<img width="1536" height="1024" alt="ChatGPT Image Feb 9, 2026, 01_56_40 PM" src="https://github.com/user-attachments/assets/f0d830ee-0fb4-4e92-8916-3ceff45a72eb" />
+
+---
+
+## 10. Timeline & Milestones
 
 | Phase | Duration | Start Date | End Date | Deliverables |
 |-------|----------|-----------|---------|--------------|
@@ -190,7 +196,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 10. Acceptance Criteria
+## 11. Acceptance Criteria
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
@@ -203,7 +209,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 11. Assumptions & Constraints
+## 12. Assumptions & Constraints
 
 ### Assumptions
 - AEM Cloud Service
@@ -219,7 +225,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 12. Risk & Mitigation
+## 13. Risk & Mitigation
 
 | Risk | Impact | Probability | Mitigation |
 |------|--------|-------------|-----------|
@@ -230,7 +236,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 13. Approval Sign-off
+## 14. Approval Sign-off
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
@@ -241,7 +247,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 14. Document History
+## 145. Document History
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
