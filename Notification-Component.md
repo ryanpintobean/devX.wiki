@@ -177,8 +177,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 ---
 
 ## 9. Design Requirements
-
-<img width="1536" height="1024" alt="ChatGPT Image Feb 9, 2026, 01_56_40 PM" src="https://github.com/user-attachments/assets/f0d830ee-0fb4-4e92-8916-3ceff45a72eb" />
+<img width="768" height="512" alt="d997b888-d65b-4a9b-9b22-2c8f13f86f3f" src="https://github.com/user-attachments/assets/34d114b7-0423-4de3-b99e-c365af4479a7" />
 
 ---
 
