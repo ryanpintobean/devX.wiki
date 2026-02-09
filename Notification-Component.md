@@ -26,15 +26,10 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 | Attribute | Value |
 |-----------|-------|
 | **Component Name** | Notification |
+| **Component Group** | Communication/Messaging |
 | **Primary Purpose** | Alert customers of important information |
 | **Target Audience** | Website visitors, subscribers, registered users |
-| **AEM Version(s)** | Cloud Service |
--- 
 
-
-<!--EndFragment-->
-</body>
-</html>
 ---
 
 ## 3. Business Objectives
