@@ -178,10 +178,10 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ## 9. Design Requirements
 ### Mobile
-<img width="768" height="512" alt="mobile" src="https://github.com/user-attachments/assets/501eb0b9-d65e-4d75-b4f9-ee39189a793f" />
+<img width="768" height="512" alt="mobile" src="https://github.com/user-attachments/assets/e1cc7c43-4cca-4b7e-96a2-0a27ae683371" />
 
 ### Tablet
-<img width="768" height="512" alt="tablet" src="https://github.com/user-attachments/assets/22bfbae1-497b-4ab5-9b09-19015bcfddbb" />
+<img width="1536768" height="512" alt="tablet" src="https://github.com/user-attachments/assets/291c44a0-b88e-449d-8478-3594856ff3dc" />
 
 ### Desktop
 <img width="768" height="512" alt="desktop" src="https://github.com/user-attachments/assets/4909ce8f-eb9c-4620-9225-bedfc51b9b28" />
