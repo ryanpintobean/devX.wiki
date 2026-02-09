@@ -1,4 +1,3 @@
-
 # Business Requirements Document (BRD)
 ## AEM CMS Component: Notification
 
