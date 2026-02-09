@@ -97,32 +97,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 6. Configurable Properties
-
-### Component Dialog Configuration
-
-| Property | Type | Default | Description | Required |
-|----------|------|---------|-------------|----------|
-| **Title** | Text | - | Notification title | Yes |
-| **Description** | RTE | - | Notification message content | Yes |
-| **Type** | Select | Info | Notification type: Info, Warning, Error, Success | Yes |
-| **Icon** | Select | Auto | Custom icon or auto-generated based on type | No |
-| **Dismissible** | Checkbox | Checked | Allow user to close notification | No |
-| **Auto-dismiss** | Checkbox | Unchecked | Auto-hide after timeout | No |
-| **Dismiss Delay (ms)** | Number | 5000 | Milliseconds before auto-dismiss | No |
-| **Position** | Select | Top | Notification position: Top, Bottom, Inline | No |
-| **CTA Text** | Text | - | Call-to-action button label | No |
-| **CTA Link** | Path | - | Link destination for CTA button | No |
-| **Target Audience** | Select | All | All Users, Authenticated, Anonymous, Mobile Only | No |
-| **Start Date** | DateTime | - | Scheduled display start date/time | No |
-| **End Date** | DateTime | - | Scheduled display end date/time | No |
-| **Background Color** | Color | Theme | Custom background color | No |
-| **Text Color** | Color | Theme | Custom text color | No |
-| **Custom CSS Classes** | Text | - | Additional CSS class names | No |
-
----
-
-## 7. Use Cases
+## 6. Use Cases
 
 ### UC1: System Maintenance Alert
 **Actor:** Content Manager  
@@ -162,21 +137,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 8. Success Criteria
-
-| Criteria | Target | Measurement |
-|----------|--------|-------------|
-| Component renders correctly on all supported devices | 100% | Manual QA testing |
-| Notification impressions tracked | 100% of notifications | Analytics dashboard |
-| Page load time impact | < 100ms additional | Performance testing |
-| Accessibility compliance | WCAG 2.1 AA | Automated testing + manual audit |
-| Content manager can create notification in < 5 minutes | 95% of cases | User testing |
-| Notification CTR (when configured) | > 2% baseline | Analytics monitoring |
-| Component availability/uptime | 99.9% | Monitoring |
-
----
-
-## 9. Design Requirements
+## 7. Design Requirements
 ### Mobile
 <img width="768" height="512" alt="mobile" src="https://github.com/user-attachments/assets/e1cc7c43-4cca-4b7e-96a2-0a27ae683371" />
 
@@ -186,11 +147,9 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 ### Desktop
 <img width="768" height="512" alt="desktop" src="https://github.com/user-attachments/assets/4909ce8f-eb9c-4620-9225-bedfc51b9b28" />
 
-
-
 ---
 
-## 10. Timeline & Milestones
+## 8. Timeline & Milestones
 
 | Phase | Duration | Start Date | End Date | Deliverables |
 |-------|----------|-----------|---------|--------------|
@@ -204,7 +163,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 11. Acceptance Criteria
+## 9. Acceptance Criteria
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
@@ -217,34 +176,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 12. Assumptions & Constraints
-
-### Assumptions
-- AEM Cloud Service
-- Required libraries are already available in the AEM instance
-- Design system/brand guidelines are finalized
-- Analytics infrastructure (DTM/Launch) is configured
-
-### Constraints
-- Component must work within AEM's responsive grid system
-- Must comply with existing security policies
-- Limited customization beyond provided properties
-- Must not require custom Java code for basic usage
-
----
-
-## 13. Risk & Mitigation
-
-| Risk | Impact | Probability | Mitigation |
-|------|--------|-------------|-----------|
-| Performance degradation with multiple notifications | HIGH | MEDIUM | Implement lazy loading and pagination |
-| Accessibility compliance issues | HIGH | LOW | Early WCAG testing, accessibility review |
-| Content manager training gaps | MEDIUM | MEDIUM | Comprehensive documentation and training sessions |
-| Browser compatibility issues | MEDIUM | LOW | Comprehensive cross-browser testing |
-
----
-
-## 14. Approval Sign-off
+## 10. Approval Sign-off
 
 | Role | Name | Signature | Date |
 |------|------|-----------|------|
@@ -255,7 +187,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 15. Document History
+## 11. Document History
 
 | Version | Date | Author | Changes |
 |---------|------|--------|---------|
