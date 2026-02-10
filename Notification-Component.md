@@ -147,21 +147,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 ---
 
-## 8. Timeline & Milestones
-
-| Phase | Duration | Start Date | End Date | Deliverables |
-|-------|----------|-----------|---------|--------------|
-| **Requirements & Design** | 2 weeks | Feb 9, 2026 | Feb 23, 2026 | Final BRD, Design specs, Wireframes |
-| **Development - Backend** | 3 weeks | Feb 24, 2026 | Mar 16, 2026 | Component code, Unit tests |
-| **Development - Frontend** | 3 weeks | Mar 10, 2026 | Mar 30, 2026 | UI implementation, CSS |
-| **QA & Testing** | 2 weeks | Mar 24, 2026 | Apr 6, 2026 | Test cases, Bug fixes |
-| **UAT** | 1 week | Apr 7, 2026 | Apr 13, 2026 | UAT sign-off |
-| **Deployment to Prod** | 1 day | Apr 14, 2026 | Apr 14, 2026 | Production release |
-| **Post-launch Support** | 2 weeks | Apr 15, 2026 | Apr 28, 2026 | Bug fixes, Monitoring |
-
----
-
-## 9. Acceptance Criteria
+## 8. Acceptance Criteria
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
@@ -171,26 +157,3 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 - [ ] Analytics tracking functional
 - [ ] Security testing passed (XSS, input validation)
 - [ ] UAT sign-off obtained from stakeholders
-
----
-
-## 10. Approval Sign-off
-
-| Role | Name | Signature | Date |
-|------|------|-----------|------|
-| **Product Manager** | | _________________ | _________ |
-| **Technical Lead** | | _________________ | _________ |
-| **Content Manager** | | _________________ | _________ |
-| **Business Stakeholder** | | _________________ | _________ |
-
----
-
-## 11. Document History
-
-| Version | Date | Author | Changes |
-|---------|------|--------|---------|
-| 1.0 | Feb 9, 2026 | Ryan Pinto | Initial BRD creation |
-
----
-
-**End of Document**
