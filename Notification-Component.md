@@ -61,23 +61,18 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 | **FR2.1** | Support notification title and description fields | HIGH |
 | **FR2.2** | Allow custom call-to-action (CTA) button with configurable link | MEDIUM |
 | **FR2.3** | Support icon customization per notification type | MEDIUM |
-| **FR2.4** | Enable icon upload or selection from library | LOW |
 
 ### 4.3 Scheduling & Visibility
 
 | Requirement ID | Description | Priority |
 |---|---|---|
 | **FR3.1** | Support scheduled start and end dates for notifications | HIGH |
-| **FR3.2** | Allow page-level or global visibility configuration | MEDIUM |
-| **FR3.3** | Support audience targeting (all users, authenticated only, device type) | MEDIUM |
 
 ### 4.4 Display & Personalization
 
 | Requirement ID | Description | Priority |
 |---|---|---|
 | **FR4.1** | Render responsive design across all devices (mobile, tablet, desktop) | HIGH |
-| **FR4.2** | Support theming/styling customization via component dialog | MEDIUM |
-| **FR4.3** | Allow background color and text color customization | MEDIUM |
 
 ---
 
@@ -85,13 +80,10 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 | Requirement ID | Description | Priority |
 |---|---|---|
-| **NFR1** | Component must load in < 500ms on 3G network | HIGH |
-| **NFR2** | Support WCAG 2.1 Level AA accessibility standards | HIGH |
-| **NFR3** | Compatible with all modern browsers (Chrome, Firefox, Safari, Edge) | HIGH |
-| **NFR4** | Support AEM responsive components framework | HIGH |
-| **NFR5** | Include analytics tracking for notification impressions and clicks | MEDIUM |
-| **NFR6** | Implement XSS protection and input validation | HIGH |
-| **NFR7** | Support multi-language content (i18n) | MEDIUM |
+| **NFR1** | Support WCAG 2.1 Level AA accessibility standards | HIGH |
+| **NFR2** | Compatible with all modern browsers (Chrome, Firefox, Safari, Edge) | HIGH |
+| **NFR3** | Support AEM responsive components framework | HIGH |
+| **NFR4** | Include analytics tracking for notification impressions and clicks | MEDIUM |
 
 ---
 
@@ -113,7 +105,6 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 1. Marketing team creates a Success-type notification with promo details
 2. Configures CTA button linking to promotion page
 3. Sets 7-day display window
-4. Targets all users
 
 ### UC3: Security Alert
 **Actor:** Security Team  
@@ -151,9 +142,7 @@ The **Notification Component** is a critical AEM CMS component designed to alert
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
-- [ ] Performance benchmarks met (< 500ms load time)
 - [ ] Cross-browser compatibility confirmed
 - [ ] Content manager user documentation completed
 - [ ] Analytics tracking functional
-- [ ] Security testing passed (XSS, input validation)
 - [ ] UAT sign-off obtained from stakeholders
