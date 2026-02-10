@@ -203,7 +203,3 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 - [ ] Marketing team training completed
 - [ ] A/B testing framework enabled
 - [ ] UAT sign-off obtained from stakeholders
-
----
-
-**End of Document**
