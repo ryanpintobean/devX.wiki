@@ -186,24 +186,10 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 ### Desktop
 
----
-
-## 8. Timeline & Milestones
-
-| Phase | Duration | Start Date | End Date | Deliverables |
-|-------|----------|-----------|---------|--------------|
-| **Requirements & Design** | 2 weeks | Feb 9, 2026 | Feb 23, 2026 | Final BRD, Wireframes, Design mockups |
-| **Development - Backend** | 4 weeks | Feb 24, 2026 | Mar 23, 2026 | Component architecture, Data models, APIs |
-| **Development - Frontend** | 4 weeks | Mar 10, 2026 | Apr 6, 2026 | UI implementation, Responsive CSS, Interactions |
-| **Integration** | 2 weeks | Mar 31, 2026 | Apr 13, 2026 | Commerce integration, Analytics setup |
-| **QA & Testing** | 3 weeks | Apr 7, 2026 | Apr 27, 2026 | Test cases, Bug fixes, Performance optimization |
-| **UAT** | 2 weeks | Apr 14, 2026 | Apr 27, 2026 | UAT sign-off, Training materials |
-| **Deployment to Prod** | 1 day | Apr 28, 2026 | Apr 28, 2026 | Production release |
-| **Post-launch Support** | 3 weeks | Apr 29, 2026 | May 19, 2026 | Bug fixes, Monitoring, Campaign support |
 
 ---
 
-## 9. Acceptance Criteria
+## 8. Acceptance Criteria
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
@@ -217,26 +203,6 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 - [ ] Marketing team training completed
 - [ ] A/B testing framework enabled
 - [ ] UAT sign-off obtained from stakeholders
-
----
-
-## 10. Approval Sign-off
-
-| Role | Name | Signature | Date |
-|------|------|-----------|------|
-| **Product Manager** | | _________________ | _________ |
-| **Marketing Director** | | _________________ | _________ |
-| **Technical Lead** | | _________________ | _________ |
-| **E-commerce Manager** | | _________________ | _________ |
-| **Business Stakeholder** | | _________________ | _________ |
-
----
-
-## 11. Document History
-
-| Version | Date | Author | Changes |
-|---------|------|--------|---------|
-| 1.0 | Feb 9, 2026 | Ryan Pinto | Initial BRD creation |
 
 ---
 
