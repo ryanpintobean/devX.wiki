@@ -38,9 +38,8 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 - **BO1:** Enable marketing teams to create and publish promotional cards without technical assistance
 - **BO2:** Increase product and service visibility across the website and digital channels
 - **BO3:** Drive customer engagement and click-through rates on promotional content
-- **BO4:** Support A/B testing and promotional campaigns with flexible offer configurations
-- **BO5:** Improve conversion rates by showcasing products and services compellingly
-- **BO6:** Provide analytics on card engagement, clicks, and conversion impact
+- **BO4:** Improve conversion rates by showcasing products and services compellingly
+- **BO5:** Provide analytics on card engagement, clicks, and conversion impact
 
 ---
 
@@ -63,9 +62,8 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 |---|---|---|
 | **FR2.1** | Support multiple image formats (JPG, PNG, WebP) | HIGH |
 | **FR2.2** | Enable image alt text for accessibility | HIGH |
-| **FR2.3** | Support video thumbnail or background video option | MEDIUM |
-| **FR2.4** | Allow rich text description with limited HTML | MEDIUM |
-| **FR2.5** | Support featured icon or category badge | LOW |
+| **FR2.3** | Allow rich text description with limited HTML | MEDIUM |
+| **FR2.4** | Support featured icon or category badge | LOW |
 
 ### 4.3 Pricing & Offers
 
@@ -75,16 +73,12 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 | **FR3.2** | Support percentage or fixed amount discount display | MEDIUM |
 | **FR3.3** | Support promotional offer messaging (e.g., "Buy 2, Get 1 Free") | MEDIUM |
 | **FR3.4** | Display stock/availability status (In Stock, Limited, Out of Stock) | MEDIUM |
-| **FR3.5** | Support dynamic pricing integration with commerce backend | LOW |
 
 ### 4.4 Targeting & Scheduling
 
 | Requirement ID | Description | Priority |
 |---|---|---|
 | **FR4.1** | Support scheduled start and end dates for promotions | HIGH |
-| **FR4.2** | Enable audience targeting (new customers, returning customers, all users) | MEDIUM |
-| **FR4.3** | Support geographic targeting (country, region) | LOW |
-| **FR4.4** | Allow device-specific visibility (mobile, desktop, tablet) | MEDIUM |
 
 ### 4.5 Customization & Styling
 
@@ -92,8 +86,6 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 |---|---|---|
 | **FR5.1** | Support card layout variations (vertical, horizontal, minimal) | MEDIUM |
 | **FR5.2** | Allow background color and text color customization | MEDIUM |
-| **FR5.3** | Support custom CSS classes for theme variations | MEDIUM |
-| **FR5.4** | Enable border and shadow customization | LOW |
 
 ---
 
@@ -101,16 +93,11 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 | Requirement ID | Description | Priority |
 |---|---|---|
-| **NFR1** | Component must load in < 600ms on 3G network | HIGH |
-| **NFR2** | Support WCAG 2.1 Level AA accessibility standards | HIGH |
-| **NFR3** | Compatible with all modern browsers (Chrome, Firefox, Safari, Edge) | HIGH |
-| **NFR4** | Support AEM responsive components and grid layout | HIGH |
-| **NFR5** | Include analytics tracking for impressions, clicks, and conversions | HIGH |
-| **NFR6** | Implement XSS protection and input validation | HIGH |
-| **NFR7** | Support multi-language content (i18n) | MEDIUM |
-| **NFR8** | Optimize images with lazy loading and responsive sizing | HIGH |
-| **NFR9** | Mobile-first design approach | HIGH |
-| **NFR10** | SEO-friendly markup (structured data, semantic HTML) | MEDIUM |
+| **NFR1** | Support WCAG 2.1 Level AA accessibility standards | HIGH |
+| **NFR2** | Compatible with all modern browsers (Chrome, Firefox, Safari, Edge) | HIGH |
+| **NFR3** | Include analytics tracking for impressions, clicks, and conversions | HIGH |
+| **NFR4** | Mobile-first design approach | HIGH |
+| **NFR5** | SEO-friendly markup (structured data, semantic HTML) | MEDIUM |
 
 ---
 
@@ -126,7 +113,6 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 4. Adds "New" promotional badge
 5. Sets primary CTA to "Explore Now" linking to product page
 6. Schedules for 2-week promotional period
-7. Targets all users, especially new customers
 
 ### UC2: Seasonal Sale Campaign
 **Actor:** E-commerce Manager  
@@ -149,8 +135,6 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 3. Displays regular pricing
 4. Primary CTA: "Add to Order" → checkout
 5. Secondary CTA: "View Details" → product page
-6. Targets returning customers
-7. Uses custom CSS for featured placement
 
 ### UC4: Service Offering Promotion
 **Actor:** Service Marketing Team  
@@ -161,8 +145,6 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 3. Configures service description and pricing
 4. Primary CTA: "Learn More" → service details page
 5. Secondary CTA: "Request Demo" → contact form
-6. Uses category tag for service classification
-7. Targets enterprise/high-value segments
 
 ### UC5: Limited-Time Flash Sale
 **Actor:** Promotions Manager  
@@ -174,7 +156,6 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 4. Shows significant price reduction
 5. Primary CTA: "Buy Now" with urgency messaging
 6. Sets short promotional window (hours/1 day)
-7. Targets mobile users for mobile-first promotion
 
 ---
 
@@ -193,13 +174,9 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 
 - [ ] All Functional Requirements (HIGH priority) implemented and tested
 - [ ] WCAG 2.1 AA compliance verified
-- [ ] Performance benchmarks met (< 600ms load time)
 - [ ] Cross-browser compatibility confirmed
 - [ ] Responsive design tested on all devices (mobile, tablet, desktop)
-- [ ] Image optimization implemented (lazy loading, responsive sizing)
-- [ ] Commerce platform integration functional and tested
 - [ ] Analytics tracking functional for impressions, clicks, and conversions
 - [ ] Content manager user documentation completed
 - [ ] Marketing team training completed
-- [ ] A/B testing framework enabled
 - [ ] UAT sign-off obtained from stakeholders
