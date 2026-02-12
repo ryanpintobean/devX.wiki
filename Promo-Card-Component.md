@@ -162,10 +162,14 @@ The **Promo Card Component** is a versatile AEM CMS component designed to promot
 ## 7. Design Requirements
 
 ### Mobile
+<img width="768" height="512" alt="5fb32540-1d27-40a3-8db6-2896f2231786" src="https://github.com/user-attachments/assets/4efb2058-29f9-4fb5-a76a-9e997cd80c0f" />
 
 ### Tablet
+<img width="768" height="512" alt="e2b63fde-49b7-48c2-93e4-3de1801e1677" src="https://github.com/user-attachments/assets/86de5234-db58-401f-8148-81d5bd0db8b6" />
+
 
 ### Desktop
+<img width="768" height="512" alt="a60e8c8a-d08c-4d82-93d7-8afb4ad2df8a" src="https://github.com/user-attachments/assets/e0579ed5-aa20-4716-8a6d-1a9b2534f954" />
 
 
 ---
